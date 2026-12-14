@@ -19,6 +19,7 @@ De monitor toont live informatie over je systeem in de terminal en kan metingen 
 
 ```text
 DD/
+├── .gitignore
 ├── README.md
 ├── requirements.txt
 ├── src/
@@ -57,13 +58,13 @@ Stoppen met `Ctrl+C`.
 
 ## Instellingen aanpassen (in de code)
 
-De instellingen staan bovenaan in `src/monitor.py` in het blok `INSTELLINGEN - PAS DIT AAN IN DE CODE`.
+De instellingen staan bovenaan in `src/monitor.py` in het blok `INSTELLINGEN`.
 
 ```python
 PAD = str(Path.home())     # Welk pad/schijf gemeten wordt
 INTERVAL = 2.0             # Aantal seconden tussen metingen
 DREMPEL = 80.0             # Waarschuwing vanaf dit percentage
-LOGGING_AAN = False        # True = CSV aan, False = CSV uit
+LOGGING_AAN = True         # True = CSV aan, False = CSV uit
 LOG_BESTAND = "metingen.csv"  # Naam van het CSV-bestand
 ```
 
